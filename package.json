@@ -1,0 +1,16 @@
+{
+  "name": "ssh-exec-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for SSH command execution with env-only credential handling",
+  "type": "module",
+  "main": "src/mcp.js",
+  "bin": {
+    "ssh-exec-mcp": "./src/mcp.js"
+  },
+  "scripts": {
+    "mcp": "node src/mcp.js",
+    "check": "node --check src/mcp.js"
+  },
+  "repository": "https://github.com/OGODEVO/ssh-exec-mcp",
+  "license": "Apache-2.0"
+}
